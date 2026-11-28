@@ -54,9 +54,9 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 ## Education
 
 | Degree | Institution | Period | Notes |
-|---|---|---|
-| B.Sc. Computer and Data Science | Global Academy @ Siam University, Bangkok | 2024 – 2028 | CGPA 3.96 / 4.0 |
-| Bachelor of Information Technology (Artificial Intelligence) | La Trobe University, Australia | 2024 – 2028 | Double degree |
+|---|---|---|---|
+| **B.Sc. Computer and Data Science** | Global Academy @ Siam University, Bangkok | 2024 – 2028 | CGPA 3.96 / 4.0 |
+| **Bachelor of Information Technology (Artificial Intelligence)** | La Trobe University, Australia | 2024 – 2028 | Double degree |
 
 ---
 
