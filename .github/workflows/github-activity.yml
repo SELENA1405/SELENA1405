@@ -1,0 +1,44 @@
+name: GitHub activity card
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/github_activity.py
+      - .github/workflows/github-activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-activity
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate assets/github-activity.svg
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/github_activity.py --user ${{ github.repository_owner }}
+
+      - name: Commit and push if changed
+        run: |
+          git add assets/github-activity.svg
+          if git diff --cached --quiet; then
+            echo "No changes to assets/github-activity.svg"
+            exit 0
+          fi
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git commit -m "Update GitHub activity card"
+          git push

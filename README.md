@@ -47,10 +47,7 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 
 ## GitHub Activity
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SELENA1405&show_icons=true&hide_rank=true&card_width=320&theme=default&hide_border=true" alt="GitHub statistics" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SELENA1405&layout=compact&card_width=320&langs_count=6&theme=default&hide_border=true" alt="Most used languages" />
-</p>
+<p align="center"><img src="assets/github-activity.svg" alt="GitHub stats, top languages and contribution activity" width="100%" /></p>
 
 ---
 
