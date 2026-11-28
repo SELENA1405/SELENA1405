@@ -28,20 +28,28 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **[Student Screen Time and Academic Performance](https://screen-time-vs-academic-performance.streamlit.app)** | Exploratory analysis and statistical testing of survey data, examining how screen time, study habits and sleep relate to academic performance. Delivered as an interactive dashboard. | Python, Pandas, NumPy, Streamlit |
-| **[Brew and Focus](https://github.com/SELENA1405/Brew-Focus)** | A study timer presented as a café. The drink empties as the user focuses, completed sessions are saved to a recipe book, and friends can study together at a shared table. [Live demo](https://selena1405.github.io/Brew-Focus/) | HTML, CSS, JavaScript, Supabase |
-| **FixifAi Classifier** | Classification model developed for model training. | [Add stack] |
-| **[Textile Website](https://github.com/SELENA1405/textile-website)** | A showcase site for textile products and collections, built as a practice project inspired by a family textile business. | HTML, CSS, JavaScript |
+### Data and Machine Learning
+
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **Student Screen Time and Academic Performance** | Exploratory analysis and statistical testing of student survey data. | Python, Pandas, NumPy, Streamlit | [Demo](https://screen-time-vs-academic-performance.streamlit.app) |
+| **Tableau to Streamlit Visualization** | Streamlit rebuild of a Tableau dashboard on teaching evaluations. | Python, Pandas, Plotly, Streamlit | [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization) · [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) |
+| **FixifAi Classifier** | Classification model developed through model training. | [Add stack] | — |
+
+### Web Development
+
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **Brew and Focus** | A study timer presented as a café. | HTML, CSS, JavaScript, Supabase | [Code](https://github.com/SELENA1405/Brew-Focus) · [Demo](https://selena1405.github.io/Brew-Focus/) |
+| **Textile Website** | Practice project inspired by a family textile business. | HTML, CSS, JavaScript | [Code](https://github.com/SELENA1405/textile-website) |
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SELENA1405&show_icons=true&theme=default&hide_border=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SELENA1405&layout=compact&theme=default&hide_border=true" alt="Most used languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SELENA1405&show_icons=true&hide_rank=true&card_width=320&theme=default&hide_border=true" alt="GitHub statistics" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SELENA1405&layout=compact&card_width=320&langs_count=6&theme=default&hide_border=true" alt="Most used languages" />
 </p>
 
 ---
@@ -49,7 +57,7 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 ## Education
 
 | Degree | Institution | Period | Notes |
-|---|---|---|---|
+|---|---|---|
 | B.Sc. Computer and Data Science | Global Academy @ Siam University, Bangkok | 2024 – 2028 | CGPA 3.96 / 4.0 |
 | Bachelor of Information Technology (Artificial Intelligence) | La Trobe University, Australia | 2024 – 2028 | Double degree |
 
@@ -60,7 +68,7 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 **Social Media Intern, Marketing Bear** · 2026
 
 Analysed engagement and competitor data across social platforms to surface performance trends, then translated the findings into data-backed content recommendations for clients and internal brands.
- 
+
 - Collected and structured competitor data across Instagram, Facebook and TikTok
 - Analysed engagement metrics to identify statistically meaningful performance patterns
 - Built repeatable tracking sheets to monitor trends and surface emerging opportunities
@@ -73,7 +81,7 @@ Analysed engagement and competitor data across social platforms to surface perfo
 
 - 4.00 Scholar Certificate of Recognition, Global Academy @ Siam University (2026)
 - Academic Award Medal, Global Academy @ Siam University (2026)
-- Entrepreneurship Workshop Certificate, ThinkX Global (2025)([View certificate](certificates/Masterclass-YouthLeadershipSummit-2025.pdf?raw=true))
+- Entrepreneurship Workshop Certificate, ThinkX Global (2025) · [View certificate](certificates/Masterclass-YouthLeadershipSummit-2025.pdf?raw=true)
 
 ---
 
