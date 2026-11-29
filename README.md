@@ -32,16 +32,16 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **Student Screen Time and Academic Performance** | Exploratory analysis and statistical testing of student survey data. | Python, Pandas, NumPy, Streamlit | [Demo](https://screen-time-vs-academic-performance.streamlit.app) |
-| **Tableau to Streamlit Visualization** | Streamlit rebuild of a Tableau dashboard on teaching evaluations. | Python, Pandas, Plotly, Streamlit | [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization) · [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) |
-| **FixifAi Classifier** | Classification model developed through model training. | [Add stack] | [Demo](https://fixifai-classifier.streamlit.app/) |
+| **Student Screen Time and Academic Performance** | Exploratory analysis and statistical testing of student survey data. | Python, Pandas, NumPy, Streamlit | [Code](https://github.com/SELENA1405/screen_time_app)  [Demo](https://screen-time-vs-academic-performance.streamlit.app) |
+| **Tableau to Streamlit Visualization** | Streamlit rebuild of a Tableau dashboard on teaching evaluations. | Python, Pandas, Plotly, Streamlit | [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization)  [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) |
+| **FixifAi Classifier** | Classification model developed through model training. | [Add stack] | [Code](https://github.com/SELENA1405/fixifai-classifier) [Demo](https://fixifai-classifier.streamlit.app/) |
 
 ### Web Development
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
 | **Brew and Focus** | A study timer presented as a café. | HTML, CSS, JavaScript, Supabase | [Code](https://github.com/SELENA1405/Brew-Focus) · [Demo](https://selena1405.github.io/Brew-Focus/) |
-| **Textile Website** | Practice project inspired by a family textile business. | HTML, CSS, JavaScript | [Code](https://github.com/SELENA1405/textile-website) |
+| **Textile Website** | Practice project inspired by a family textile business. | HTML, CSS, JavaScript | [Code](https://github.com/SELENA1405/textile-website) · [Demo](https://selena1405.github.io/textile-website/)|
 
 ---
 
