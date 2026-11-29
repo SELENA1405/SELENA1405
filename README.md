@@ -34,7 +34,7 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 |---|---|---|---|
 | **Student Screen Time and Academic Performance** | Exploratory analysis and statistical testing of student survey data. | Python, Pandas, NumPy, Streamlit | [Code](https://github.com/SELENA1405/screen_time_app)  [Demo](https://screen-time-vs-academic-performance.streamlit.app) |
 | **Tableau to Streamlit Visualization** | Streamlit rebuild of a Tableau dashboard on teaching evaluations. | Python, Pandas, Plotly, Streamlit | [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization)  [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) |
-| **FixifAi Classifier** | Classification model developed through model training. | [Add stack] | [Code](https://github.com/SELENA1405/fixifai-classifier) [Demo](https://fixifai-classifier.streamlit.app/) |
+| **FixifAi Classifier** | Classification model developed through model training. | Python, Pandas, NumPy, scikit-learn, Plotly, Matplotlib, Streamlit, Parquet/PyArrow | [Code](https://github.com/SELENA1405/fixifai-classifier) [Demo](https://fixifai-classifier.streamlit.app/) |
 
 ### Web Development
 
