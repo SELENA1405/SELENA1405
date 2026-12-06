@@ -35,6 +35,8 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 | **Student Screen Time and Academic Performance** | Exploratory analysis and statistical testing of student survey data. | Python, Pandas, NumPy, Streamlit | [Code](https://github.com/SELENA1405/screen_time_app)  [Demo](https://screen-time-vs-academic-performance.streamlit.app) |
 | **Tableau to Streamlit Visualization** | Streamlit rebuild of a Tableau dashboard on teaching evaluations. | Python, Pandas, Plotly, Streamlit | [Code](https://github.com/SELENA1405/Tableau-to-Streamlit-Visualization)  [Demo](https://academic-and-quality-assurance-staff-dashboard.streamlit.app/) |
 | **FixifAi Classifier** | Classification model developed through model training. | Python, Pandas, NumPy, scikit-learn, Plotly, Matplotlib, Streamlit, Parquet/PyArrow | [Code](https://github.com/SELENA1405/fixifai-classifier) [Demo](https://fixifai-classifier.streamlit.app/) |
+| **Thai Hotel Deal Planner** | Streamlit dashboard using Thai tourism, rainfall and temperature data across 77 provinces to plan hotel promotions. | Python, Pandas, Streamlit, Excel | [Code](https://github.com/SELENA1405/thai-hotel-deal-planner)  |
+| **Online Shoppers Purchase Prediction** | Random forest model predicting purchases from 12,330 online shopping sessions (~0.76 ROC-AUC). | Python, Pandas, scikit-learn, Matplotlib, Seaborn, Altair, Streamlit | [Code](https://github.com/SELENA1405/online-shoppers-purchase-prediction) [Demo](https://online-shoppers-purchase-prediction-ml.streamlit.app/) |
 
 ### Web Development
 
@@ -56,7 +58,7 @@ I am currently seeking **Data Analyst** and **Data Scientist** opportunities.
 | Degree | Institution | Period | Notes |
 |---|---|---|---|
 | **B.Sc. Computer and Data Science** | Global Academy @ Siam University, Thailand | 2024 – 2028 | CGPA 3.96 / 4.0 |
-| **Bachelor of Information Technology (Artificial Intelligence)** | La Trobe University, Australia | 2024 – 2028 | Double degree |
+| **B.Comp.Sc. Artificial Intelligence** | La Trobe University, Australia | 2024 – 2028 | Double degree |
 
 ---
 
